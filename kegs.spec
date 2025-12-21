@@ -10,6 +10,7 @@ Source:       http://kegs.sourceforge.net/%name.%version.tar.gz
 Patch0:       %name.%version.dif
 Patch1:       kegs-0.91-joystickpath.patch
 Patch2:       kegs-0.91-crosscompile.patch
+BuildRequires:	make
 BuildRequires: X11-devel
 
 %description
