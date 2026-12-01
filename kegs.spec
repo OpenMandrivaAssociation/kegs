@@ -29,9 +29,9 @@ cd src
 rm -f vars
 cat <<EOT >vars
 TARGET = xkegs
-OBJECTS = \$(OBJECTS1) xdriver.o
+OBJECTS1 = xdriver.o
 CCOPTS = $RPM_OPT_FLAGS
-%ifarch %ix86 x86_64 %arm ia64
+%ifarch %{ix86} %{x86_64} %{arm} aarch64 %{riscv}
 OPTS = -DKEGS_LITTLE_ENDIAN -DNDEBUG
 %else
 OPTS = -DNDEBUG
