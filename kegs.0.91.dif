@@ -1,7 +1,7 @@
 --- src/sim65816.c
-+++ src/sim65816.c	2007/08/16 13:47:09
-@@ -22,7 +22,7 @@
- char g_argv0_path[256] = "./";
++++ src/sim65816.c
+@@ -25,7 +25,7 @@
+ char g_argv0_path[ARGV0_PATH_LEN+1] = "./";
  
  const char *g_kegs_default_paths[] = { "", "./", "${HOME}/",
 -	"${HOME}/Library/KEGS/",

@@ -2,12 +2,12 @@ Name:         kegs
 License:      GPLv2
 Group:        Emulators
 Autoreqprov:  on
-Version:      0.91
-Release:      0.5
+Version:      1.05
+Release:      1
 Summary:      Apple IIgs emulator
 URL:          https://kegs.sourceforge.net/
-Source:       http://kegs.sourceforge.net/%name.%version.tar.gz
-Patch0:       %name.%version.dif
+Source:       https://downloads.sourceforge.net/project/kegs/kegs.%{version}/kegs.%{version}.tar.gz
+Patch0:       kegs.0.91.dif
 Patch1:       kegs-0.91-joystickpath.patch
 Patch2:       kegs-0.91-crosscompile.patch
 BuildRequires:	make
@@ -18,9 +18,9 @@ Requires ROM and disk images to work.
 
 %prep
 %setup -q -n %name.%version
-%patch0 -p0
-%patch1 -p1 -b .jspath~
-%patch2 -p1 -b .cross~
+%patch 0 -p0
+%patch 1 -p1 -b .jspath~
+%patch 2 -p1 -b .cross~
 
 %build
 # build section
