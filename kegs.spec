@@ -11,7 +11,8 @@ Patch0:       kegs.0.91.dif
 Patch1:       kegs-0.91-joystickpath.patch
 Patch2:       kegs-0.91-crosscompile.patch
 BuildRequires:	make
-BuildRequires: X11-devel
+BuildRequires:	pkgconfig(x11)
+BuildRequires:	pkgconfig(xext)
 
 %description
 Requires ROM and disk images to work.
